@@ -10,8 +10,8 @@ public class AdminDaoImp implements AdminDao{
 	
 	Connection con = null;
 	
-	public AdminDaoImp(){
-		con=Connect.getConnect();
+	public AdminDaoImp() {
+		con = Connect.getConnect();
 	}
 
 	@Override
