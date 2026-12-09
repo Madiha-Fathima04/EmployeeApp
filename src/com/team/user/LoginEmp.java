@@ -41,7 +41,7 @@ public class LoginEmp {
 				break;
 			
 			case 2: 
-				//UpdateEmp.updateemp(e);
+				UpdateEmp.updateemp(e);
 				break;
 				
 			case 3:

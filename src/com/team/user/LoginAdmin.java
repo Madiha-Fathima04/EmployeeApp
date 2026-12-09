@@ -38,11 +38,11 @@ public class LoginAdmin {
 				
 				switch(choice) {
 				case 1: 
-					//Adminsec.adminsec();
+					AdminSec.adminsec();
 					break;
 				
 				case 2: 
-					//Empsec.empsec();
+					EmpSec.empsec();
 					break;
 					
 				case 3:
