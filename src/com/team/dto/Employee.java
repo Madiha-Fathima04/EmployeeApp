@@ -10,6 +10,7 @@ public class Employee {
 	private String location;
 	private String password;
 	private String date;
+	
 	public int getEid() {
 		return eid;
 	}
