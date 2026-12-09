@@ -33,9 +33,9 @@ public class AdminDaoImp implements AdminDao{
 	}
 
 	@Override
-	public boolean getAdmin(String email, String password) {
+	public Admin getAdmin(String email, String password) {
 		// TODO Auto-generated method stub
-		return false;
+		return null;
 	}
 
 	@Override

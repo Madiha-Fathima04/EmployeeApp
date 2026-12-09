@@ -33,9 +33,9 @@ public class EmployeeDaoImp implements EmployeeDao{
 	}
 
 	@Override
-	public boolean getEmployee(long phone, String password) {
+	public Employee getEmployee(long phone, String password) {
 		// TODO Auto-generated method stub
-		return false;
+		return null;
 	}
 
 	@Override
