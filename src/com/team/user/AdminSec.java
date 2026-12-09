@@ -23,6 +23,7 @@ public class AdminSec {
 			System.out.println("4. View admin details");
 			System.out.println("5. Exit");
 			
+			System.out.println("Enter your choice:");
 			int choice = sc.nextInt();
 			
 			switch(choice) {
