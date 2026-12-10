@@ -19,8 +19,35 @@ public class EmployeeDaoImp implements EmployeeDao{
 
 	@Override
 	public boolean insertEmployee(Employee e) {
-		// TODO Auto-generated method stub
-		return false;
+	
+String query = "INSERT INTO EMPLOYEE(Ename,Email,Phone,Dept,Location,Password,Date)VALUES(?,?,?,?,?,?,SYSDATE())";
+		
+		PreparedStatement ps = null;
+		int res=0;
+		
+		try {
+			ps=con.prepareStatement(query);
+			
+			ps.setString(1,e.getEname());
+			ps.setString(2,e.getEmail());
+			ps.setLong(3,e.getPhone());
+			ps.setString(4,e.getDept());
+			ps.setString(5,e.getLocation());
+			ps.setString(6,e.getPassword());
+			
+			res=ps.executeUpdate();
+			
+		}
+		catch(SQLException ex) {
+			ex.printStackTrace();
+		}
+		
+		if(res>0) {
+			return true;
+		}else {
+			return false;
+		}
+	
 	}
 
 	@Override
