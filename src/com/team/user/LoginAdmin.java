@@ -8,7 +8,7 @@ import com.team.dto.Admin;
 
 public class LoginAdmin {
 	
-	public static void loginadmin() {
+	public static void loginAdmin() {
 		
 		AdminDao at = new AdminDaoImp();
 		
@@ -38,11 +38,11 @@ public class LoginAdmin {
 				
 				switch(choice) {
 				case 1: 
-					AdminSec.adminsec();
+					AdminSec.adminSec();
 					break;
 				
 				case 2: 
-					EmpSec.empsec();
+					EmpSec.empSec();
 					break;
 					
 				case 3:

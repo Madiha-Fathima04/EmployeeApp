@@ -8,7 +8,7 @@ import com.team.dto.Employee;
 
 public class LoginEmp {
 	
-	public static void loginemp() {
+	public static void loginEmp() {
 		
 		EmployeeDao et = new EmployeeDaoImp();
 		
@@ -41,7 +41,7 @@ public class LoginEmp {
 				break;
 			
 			case 2: 
-				UpdateEmp.updateemp(e);
+				UpdateEmp.updateEmp(e);
 				break;
 				
 			case 3:

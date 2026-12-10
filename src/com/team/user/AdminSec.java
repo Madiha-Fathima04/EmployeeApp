@@ -10,7 +10,7 @@ import com.team.dto.Admin;
 
 public class AdminSec {
 	
-	public static void adminsec() {
+	public static void adminSec() {
 		
 		AdminDao at = new AdminDaoImp();
 		
@@ -28,15 +28,15 @@ public class AdminSec {
 			
 			switch(choice) {
 			case 1: 
-				//InsertAdmin.insertadmin();
+				InsertAdmin.insertAdmin();
 				break;
 			
 			case 2:
-				//DeleteAdmin.deleteadmin();
+				//DeleteAdmin.deleteAdmin();
 				break;
 			
 			case 3:
-				//UpdateAdmin.updateadmin();
+				//UpdateAdmin.updateAdmin();
 				break;
 				
 			case 4:

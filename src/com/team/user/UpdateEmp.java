@@ -8,7 +8,7 @@ import com.team.dto.Employee;
 
 public class UpdateEmp {
 	
-	public static void updateemp(Employee e) {
+	public static void updateEmp(Employee e) {
 		
 		EmployeeDao et = new EmployeeDaoImp();
 		

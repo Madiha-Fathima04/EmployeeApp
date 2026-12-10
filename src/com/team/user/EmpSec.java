@@ -10,7 +10,7 @@ import com.team.dto.Employee;
 
 public class EmpSec {
 	
-	public static void empsec() {
+	public static void empSec() {
 		
 		EmployeeDao et = new EmployeeDaoImp();
 		

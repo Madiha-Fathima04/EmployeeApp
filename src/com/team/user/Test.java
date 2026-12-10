@@ -21,11 +21,11 @@ public class Test {
 			
 			switch(choice) {
 			case 1:
-				LoginAdmin.loginadmin();
+				LoginAdmin.loginAdmin();
 				break;
 				
 			case 2: 
-				LoginEmp.loginemp();
+				LoginEmp.loginEmp();
 				break;
 				
 				
