@@ -30,7 +30,7 @@ public class EmployeeDaoImp implements EmployeeDao{
 
 	@Override
 	public boolean updateEmployee(Employee e) {
-		 String query = "UPDATE EMPLOYEE SET ENAME=?, EMAIL=?, PHONE=?, DEPT=?, LOCATION=?, PASSWORD=? WHERE EID=?";
+		 String query = "UPDATE EMPLOYEE SET ENAME=?, DEPT=?, LOCATION=? WHERE EID=?";
 
 		    PreparedStatement ps = null;
 
@@ -42,15 +42,13 @@ public class EmployeeDaoImp implements EmployeeDao{
 
 		        ps.setString(1, e.getEname());
 
-		        ps.setString(2, e.getEmail());
+		        ps.setString(2, e.getDept());
 
-		        ps.setLong(3, e.getPhone());
+		        ps.setString(3, e.getLocation());
 
-		        ps.setString(4, e.getDept());
+		        ps.setInt(4, e.getEid());
 
-		        ps.setString(5, e.getLocation());
-
-		        ps.setString(6, e.getPassword());
+		        
 
 		      
 
