@@ -10,7 +10,7 @@ public class Connect {
 		
 		Connection con = null;
 		
-		String url = "jdbc:mysql://localhost:3306/studentapp";
+		String url = "jdbc:mysql://localhost:3306/employeeapp";
 		String user = "root";
 		String password = "tiger";
 		
@@ -18,7 +18,7 @@ public class Connect {
 			
 			Class.forName("com.mysql.cj.jdbc.Driver");
 			
-			DriverManager.getConnection(url, user, password);
+			con = DriverManager.getConnection(url, user, password);
 			
 			
 			
