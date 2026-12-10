@@ -28,15 +28,15 @@ public class EmpSec {
 			
 			switch(choice) {
 			case 1: 
-				//InsertEmp.insertemp();
+				InsertEmp.insertEmp();
 				break;
 			
 			case 2:
-				//DeleteEmp.deleteemp();
+				DeleteEmp.deleteEmp();
 				break;
 			
 			case 3:
-				//UpdateEmp.updateemp();
+				UpdateEmp.updateEmp();
 				break;
 				
 			case 4:

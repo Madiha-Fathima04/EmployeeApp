@@ -10,7 +10,7 @@ import com.team.dto.Admin;
 
 public class AdminSec {
 	
-	public static void adminSec() {
+	public static void adminSec(Admin a) {
 		
 		AdminDao at = new AdminDaoImp();
 		
@@ -19,8 +19,8 @@ public class AdminSec {
 		while(true) {
 			System.out.println("1. Add admin");
 			System.out.println("2. Remove admin");
-			System.out.println("3. Modify Admin");
-			System.out.println("4. View admin details");
+			System.out.println("3. Modify your details");
+			System.out.println("4. View all admin details");
 			System.out.println("5. Exit");
 			
 			System.out.println("Enter your choice:");
@@ -32,11 +32,11 @@ public class AdminSec {
 				break;
 			
 			case 2:
-				//DeleteAdmin.deleteAdmin();
+				DeleteAdmin.deleteAdmin();
 				break;
 			
 			case 3:
-				//UpdateAdmin.updateAdmin();
+				UpdateAdmin.updateAdmin(a);
 				break;
 				
 			case 4:

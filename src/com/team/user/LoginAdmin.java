@@ -38,7 +38,7 @@ public class LoginAdmin {
 				
 				switch(choice) {
 				case 1: 
-					AdminSec.adminSec();
+					AdminSec.adminSec(a);
 					break;
 				
 				case 2: 
