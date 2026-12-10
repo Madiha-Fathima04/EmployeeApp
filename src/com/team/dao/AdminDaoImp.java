@@ -41,6 +41,7 @@ public class AdminDaoImp implements AdminDao{
 	public Admin getAdmin(String email, String password) {
 		String query = "SELECT * FROM ADMIN WHERE EMAIL = ? AND PASSWORD = ?";
 		
+		
 		PreparedStatement ps = null;
 		ResultSet rs = null;
 		Admin a = null;
