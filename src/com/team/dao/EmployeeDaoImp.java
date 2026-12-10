@@ -2,9 +2,7 @@ package com.team.dao;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
-import java.sql.ResultSet;
 import java.sql.SQLException;
-import java.util.ArrayList;
 import java.util.List;
 
 
@@ -33,8 +31,42 @@ public class EmployeeDaoImp implements EmployeeDao{
 
 	@Override
 	public boolean updateEmployee(Employee e) {
-		// TODO Auto-generated method stub
-		return false;
+		 String query = "UPDATE EMPLOYEE SET ENAME=?, DEPT=?, LOCATION=? WHERE EID=?";
+
+		    PreparedStatement ps = null;
+
+		    int res = 0;
+
+		    try {
+
+		        ps = con.prepareStatement(query);
+
+		        ps.setString(1, e.getEname());
+
+		        ps.setString(2, e.getDept());
+
+		        ps.setString(3, e.getLocation());
+
+		        ps.setInt(4, e.getEid());
+
+		        
+
+		      
+
+		        res = ps.executeUpdate();
+
+		    } catch (SQLException ex) {
+
+		        ex.printStackTrace();
+
+		    }
+
+		    if(res > 0) {
+		        return true;
+		    }
+		    else {
+		        return false;
+		    }
 	}
 
 	@Override
