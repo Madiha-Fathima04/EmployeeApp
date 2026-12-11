@@ -2,9 +2,7 @@ package com.team.dao;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
-import java.sql.ResultSet;
 import java.sql.SQLException;
-import java.util.ArrayList;
 import java.util.List;
 
 
@@ -54,9 +52,26 @@ String query = "INSERT INTO EMPLOYEE(Ename,Email,Phone,Dept,Location,Password,Da
 
 	@Override
 	public boolean deleteEmployee(Employee e) {
-		// TODO Auto-generated method stub
-		return false;
+		String query="delete from employee where phone=?";
+		PreparedStatement ps=null;
+		int i = 0;
+		
+		try {
+			ps=con.prepareStatement(query);
+			ps.setLong(1,e.getPhone());
+				
+			i=ps.executeUpdate();
+			
+			 		
+		} catch (SQLException e1) {
+			e1.printStackTrace();
 	}
+		 if(i>0) {
+			  return true;
+		  }else {
+			  return false;
+		  }
+}
 
 	@Override
 	public boolean updateEmployee(Employee e) {
