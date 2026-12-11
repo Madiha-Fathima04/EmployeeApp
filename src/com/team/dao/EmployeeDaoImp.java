@@ -54,13 +54,13 @@ String query = "INSERT INTO EMPLOYEE(Ename,Email,Phone,Dept,Location,Password,Da
 
 	@Override
 	public boolean deleteEmployee(Employee e) {
-		String query="delete from employee where phone=?";
+		String query="delete from employee where eid=?";
 		PreparedStatement ps=null;
 		int i = 0;
 		
 		try {
 			ps=con.prepareStatement(query);
-			ps.setLong(1,e.getPhone());
+			ps.setLong(1,e.getEid());
 				
 			i=ps.executeUpdate();
 			
