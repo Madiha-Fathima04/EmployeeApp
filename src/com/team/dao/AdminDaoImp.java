@@ -1,6 +1,8 @@
 package com.team.dao;
 
 import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
 import java.util.List;
 
 import com.team.connectors.Connect;
@@ -22,8 +24,26 @@ public class AdminDaoImp implements AdminDao{
 
 	@Override
 	public boolean deleteAdmin(Admin a) {
-		// TODO Auto-generated method stub
-		return false;
+		String query="delete from admin where aid=?";
+		PreparedStatement ps=null;
+		int i = 0;
+		
+		try {
+		ps=con.prepareStatement(query);
+		
+		ps.setInt(1,a.getAid());
+		i=ps.executeUpdate();		
+			
+	} catch (SQLException e) {
+		// TODO Auto-generated catch block
+		e.printStackTrace();
+	}
+		if(i > 0) {
+			return true;
+		}
+		else {
+			return false;
+		}
 	}
 
 	@Override
